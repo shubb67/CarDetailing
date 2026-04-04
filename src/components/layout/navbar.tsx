@@ -34,13 +34,13 @@ export function Navbar() {
           <Link href="/" className="flex items-center gap-3 group">
             <div className="w-10 h-10 rounded-lg overflow-hidden bg-white/5 border border-white/10 group-hover:border-primary/50 transition-colors flex items-center justify-center">
               <img 
-                src={`${import.meta.env.BASE_URL}images/logo.png`} 
+                src={`${import.meta.env.BASE_URL}images/logo3.png`} 
                 alt="Shield & Shine Logo" 
                 className="w-full h-full object-cover"
               />
             </div>
             <span className="font-display font-bold text-xl tracking-wide text-white group-hover:text-primary transition-colors">
-              SHIELD & SHINE
+             BEAST DETAILING
             </span>
           </Link>
 
