@@ -20,14 +20,14 @@ export function Footer() {
                 />
               </div>
               <span className="font-display font-bold text-lg text-white">
-                SHIELD & SHINE
+                Beast Detailing
               </span>
             </Link>
             <p className="text-muted-foreground text-sm leading-relaxed">
               Thunder Bay's premier automotive detailing studio. Specializing in high-end correction, ceramic coatings, and complete restorations.
             </p>
             <div className="flex gap-4">
-              <a href="#" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white/70 hover:bg-primary hover:text-white transition-all">
+              <a href="https://www.instagram.com/shubham_prashar_" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white/70 hover:bg-primary hover:text-white transition-all">
                 <Instagram className="w-5 h-5" />
               </a>
               <a href="#" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white/70 hover:bg-primary hover:text-white transition-all">
@@ -64,15 +64,15 @@ export function Footer() {
             <ul className="space-y-4">
               <li className="flex items-start gap-3 text-muted-foreground text-sm">
                 <MapPin className="w-5 h-5 text-primary shrink-0" />
-                <span>123 Detailer Ave<br/>Thunder Bay, ON P7B 1A1</span>
+                <span>113 Spruce Crt<br/>Thunder Bay, ON P7C 1A1</span>
               </li>
               <li className="flex items-center gap-3 text-muted-foreground text-sm">
                 <Phone className="w-5 h-5 text-primary shrink-0" />
-                <span>(807) 555-0199</span>
+                <span>(587) 370-0079</span>
               </li>
               <li className="flex items-center gap-3 text-muted-foreground text-sm">
                 <Mail className="w-5 h-5 text-primary shrink-0" />
-                <span>info@shieldandshine.ca</span>
+                <span>shubhamprashar@yahoo.com</span>
               </li>
             </ul>
           </div>
@@ -80,7 +80,7 @@ export function Footer() {
 
         <div className="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-muted-foreground text-sm text-center md:text-left">
-            &copy; {new Date().getFullYear()} Shield & Shine Detailing. All rights reserved.
+            &copy; {new Date().getFullYear()} Beast Detailing. All rights reserved.
           </p>
           <div className="flex gap-6 text-sm text-muted-foreground">
             <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
